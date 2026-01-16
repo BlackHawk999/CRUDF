@@ -1,0 +1,14 @@
+// app global styles
+body {
+  font-family: 'Roboto', '-apple-system', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.q-page {
+  padding: 16px;
+}
+
+@media (max-width: 600px) {
+  .q-page {
+    padding: 8px;
+  }
+}
